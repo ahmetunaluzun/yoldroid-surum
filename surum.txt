@@ -1,4 +1,4 @@
-surum_kodu=22
-surum=1.0.21
-dosya=AracEkrani-1.0.21.apk
-sha256=1098fe01523065798a830183278c96b1fe5d7cf15fa4844a5644c832fce84412
+surum_kodu=23
+surum=1.0.22
+dosya=AracEkrani-1.0.22.apk
+sha256=7993b7e70d34629aa80b4628a25c6c3e0d0de3608eaa6e89facd41891e6e873c
